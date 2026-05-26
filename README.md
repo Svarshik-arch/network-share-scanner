@@ -50,7 +50,7 @@ GitHub: [@Svarshik-arch](https://github.com/Svarshik-arch)
 ## 🚀 Installation / Установка
 
 ```bash
-git clone https://github.com/Svarshik-arch/network-scanner.git
+git clone https://github.com/Svarshik-arch/netwok-share-scanner.git
 cd network-scanner
 pip install -r requirements.txt
 ```
