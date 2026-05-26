@@ -1,0 +1,23 @@
+# 🖧 Network Share Scanner
+
+> Cross-platform CLI utility for discovering and mounting SMB network shares.
+
+**Network Share Scanner** — это кроссплатформенная CLI-утилита для обнаружения и автоматического монтирования SMB-сетевых ресурсов на Linux и macOS.
+
+### Key Features / Ключевые возможности:
+- Scan local network for SMB shares / Сканирование локальной сети на наличие SMB-ресурсов
+- Automatic mounting of discovered shares / Автоматическое монтирование найденных ресурсов
+- Interactive mode with share selection / Интерактивный режим с выбором из списка
+- Background monitoring for new shares / Фоновый мониторинг новых ресурсов
+- Guest & authenticated access / Гостевой доступ и аутентификация
+
+### Quick Start / Быстрый старт:
+```bash
+git clone https://github.com/Svarshik-arch/network-scanner.git
+cd network-scanner
+pip install -r requirements.txt
+python network_drive_scanner.py --scan
+```
+
+### Author / Автор:
+**Svarshik-arch** — [github.com/Svarshik-arch](https://github.com/Svarshik-arch)
